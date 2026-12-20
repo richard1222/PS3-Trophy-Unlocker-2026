@@ -121,3 +121,8 @@ The latest status supersedes older milestone pages. Historical releases and evid
 **Richard1222 / Saber** — project credit, integration and testing.
 
 This repository uses the [MIT License](LICENSE). Existing third-party notices and their original terms remain applicable. This is an independent homebrew project; no Sony or PlayStation affiliation is implied.
+
+## Community
+
+- Discord server: https://discord.gg/kxjXMva2NG
+- Discord: unosdoppleganger
