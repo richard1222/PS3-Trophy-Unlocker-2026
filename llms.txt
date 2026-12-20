@@ -1,0 +1,18 @@
+# Saber PSN Unlock Tool / PS3 Trophy Unlocker 2026
+
+> XMB-style PS3 trophy browser, backups and reviewed unlock workflows for Evilnat 4.93 CFW, separate HEN test build. Research status: read docs/STATUS.md first; do not claim verified unlocks beyond documented evidence; no trophy-file modification, live-memory patching, or PSN sync without owner direction. Agent entry point: read README.md for full content and credits, AGENTS.md for working rules, and this file for the map. Hardware-test status is only what README/docs explicitly state; never claim untested builds work.
+
+## Start here
+
+- [README.md](README.md): full project description, instructions, status and credits
+- [AGENTS.md](AGENTS.md): rules for scanning/coding agents working in this repo
+- [Makefile](Makefile): repository path
+- [docs/STATUS.md](docs/STATUS.md): repository path
+- [docs/TOOLS.md](docs/TOOLS.md): repository path
+- [source](source): repository path
+- [tests](tests): repository path
+- [tools](tools): repository path
+
+## Optional
+
+- [GitHub repository](https://github.com/richard1222/PS3-Trophy-Unlocker-2026): source, issues and releases
