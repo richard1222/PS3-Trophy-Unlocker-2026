@@ -126,3 +126,5 @@ This repository uses the [MIT License](LICENSE). Existing third-party notices an
 
 - Discord server: https://discord.gg/kxjXMva2NG
 - Discord: unosdoppleganger
+
+Contributors: Saber (Muse) — contributor
